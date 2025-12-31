@@ -1,0 +1,18 @@
+{
+  "model_type": "RandomForestClassifier",
+  "feature_names": [
+    "Gender",
+    "Age",
+    "City",
+    "Membership Type",
+    "Total Spend",
+    "Items Purchased",
+    "Average Rating",
+    "Discount Applied",
+    "Days Since Last Purchase"
+  ],
+  "training_date": "2025-12-31T12:06:15.902413",
+  "training_samples": 280,
+  "test_samples": 70,
+  "features_count": 9
+}

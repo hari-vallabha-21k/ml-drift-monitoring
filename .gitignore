@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Data files
+data/*.csv
+!data/train.csv
+data/production/
+!data/production_simulator.py
+
+# Model files
+model/*.pkl
+model/*.joblib
+model/*.h5
+
+# Logs
+logs/
+*.log
+
+# Storage (generated reports)
+storage/baseline_stats.json
+storage/drift_reports/
+storage/confidence_reports/
+storage/decision_report.json
+
+# Temporary files
+*.tmp
+*.temp
+.env
+.env.local
+
+# OS
+Thumbs.db
+.DS_Store

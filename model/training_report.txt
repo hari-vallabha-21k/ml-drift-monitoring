@@ -1,0 +1,40 @@
+======================================================================
+MODELGUARD - MODEL TRAINING REPORT
+======================================================================
+
+Training Date: 2025-12-31 12:06:15
+Model Type: RandomForestClassifier
+
+Dataset Information:
+  - Training samples: 280
+  - Test samples: 70
+  - Features: 9
+  - Target distribution: {'Class_0': 85, 'Class_1': 100, 'Class_2': 93, 'Class_3': 2}
+
+Model Performance:
+  - Accuracy:  1.000
+  - Precision: 1.000
+  - Recall:    1.000
+  - F1 Score:  1.000
+
+Features Used:
+  1. Gender
+  2. Age
+  3. City
+  4. Membership Type
+  5. Total Spend
+  6. Items Purchased
+  7. Average Rating
+  8. Discount Applied
+  9. Days Since Last Purchase
+
+Top 5 Important Features:
+  - Total Spend                    0.2144
+  - Days Since Last Purchase       0.2122
+  - Discount Applied               0.1519
+  - City                           0.1297
+  - Items Purchased                0.1280
+
+======================================================================
+[OK] Model is ready for deployment and monitoring
+======================================================================

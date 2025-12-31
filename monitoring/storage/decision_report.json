@@ -1,0 +1,40 @@
+{
+  "timestamp": "2025-12-31T15:39:25.487051",
+  "final_decision": "FULL_RETRAIN",
+  "priority": "URGENT",
+  "drift_evaluation": {
+    "metric_type": "drift",
+    "avg_psi": 1.8808462226133429,
+    "drift_rate": 0.8,
+    "severity": "HIGH",
+    "decision": "FULL_RETRAIN",
+    "priority": "URGENT"
+  },
+  "confidence_evaluation": {
+    "metric_type": "confidence",
+    "decay_percent": 15.892017562758049,
+    "low_conf_rate": 0.238,
+    "severity": "HIGH",
+    "decision": "FULL_RETRAIN",
+    "priority": "URGENT"
+  },
+  "explanation": "Feature drift detected: 80.0% of features show significant drift (PSI: 1.881) Model confidence has degraded by 15.9% with 23.8% low-confidence predictions Full model retraining is recommended to restore performance.",
+  "root_causes": [
+    "Primary drift in features: Total Spend, Age, Items Purchased",
+    "Widespread feature drift suggests significant data distribution shift"
+  ],
+  "action_items": [
+    "1. Collect recent production data (last 2-4 weeks)",
+    "2. Validate data quality and remove outliers",
+    "3. Retrain model with combined training + production data",
+    "4. Perform A/B test: new model vs current model",
+    "5. Monitor new model performance for 1-2 weeks before full deployment",
+    "[WARN] Focus retraining on drifted features identified above"
+  ],
+  "estimated_impact": {
+    "effort": "HIGH",
+    "time_estimate": "3-5 days",
+    "risk": "MEDIUM",
+    "benefit": "Restore model performance to baseline levels"
+  }
+}

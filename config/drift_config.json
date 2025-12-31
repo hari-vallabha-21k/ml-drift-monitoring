@@ -1,0 +1,35 @@
+{
+  "num_batches": 15,
+  "batch_size": 500,
+  "start_date": "2024-01-01",
+  "batch_frequency_days": 7,
+  "drift_scenarios": {
+    "Age": {
+      "type": "gradual_shift",
+      "magnitude": 0.15
+    },
+    "Total Spend": {
+      "type": "gradual_shift",
+      "magnitude": 0.20
+    },
+    "Items Purchased": {
+      "type": "sudden_shift",
+      "start_batch": 8,
+      "magnitude": 0.30
+    },
+    "Days Since Last Purchase": {
+      "type": "gradual_shift",
+      "magnitude": 0.25
+    },
+    "Average Rating": {
+      "type": "variance_change",
+      "magnitude": 0.15
+    },
+    "Discount Applied": {
+      "type": "seasonal",
+      "magnitude": 0.20,
+      "period": 4
+    }
+  },
+  "noise_level": 0.05
+}
